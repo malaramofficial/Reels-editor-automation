@@ -1,0 +1,60 @@
+{
+  "trends": [
+    {
+      "name": "Viral Velocity (Beat + Slow/Fast)",
+      "description": "Fast 1.8x buildup clips snapping into 0.5x slow-motion bass drops with punchy beat zooms and flashes.",
+      "speed_rule": {
+        "low_buildup": "fast",
+        "mid_groove": "normal",
+        "high_drop": "slow"
+      },
+      "preferred_vfx": ["beat_zoom", "white_flash", "camera_shake", "rgb_glitch"],
+      "preferred_transitions": ["hard_cut", "slideleft", "wipeup"],
+      "color_grade": "warm_vibrant",
+      "min_beat_gap": 0.45,
+      "prompt_instruction": "Use 'fast' speed on low-energy buildup beats, switch to 'slow' motion on high-energy bass drops with 'white_flash' or 'rgb_glitch' VFX, and alternate 'hard_cut' with 'slideleft' or 'wipeup' transitions."
+    },
+    {
+      "name": "Desi / Folk Bass Hit",
+      "description": "Hard-hitting dhol/bass drop cuts with camera shake, white flash, and warm saturated color grading.",
+      "speed_rule": {
+        "low_buildup": "fast",
+        "mid_groove": "normal",
+        "high_drop": "slow"
+      },
+      "preferred_vfx": ["camera_shake", "white_flash", "beat_zoom"],
+      "preferred_transitions": ["hard_cut", "wipeup", "smoothleft"],
+      "color_grade": "warm_vibrant",
+      "min_beat_gap": 0.50,
+      "prompt_instruction": "Emphasize heavy bass drops with 'camera_shake' and 'white_flash' plus 'slow' motion. Use 'fast' motion during buildup vocals and 'warm_vibrant' color grade."
+    },
+    {
+      "name": "Cinematic Emotional",
+      "description": "Longer atmospheric cuts with slow-motion drops, vignette glow, subtle film grain, and moody teal-orange/dark tones.",
+      "speed_rule": {
+        "low_buildup": "normal",
+        "mid_groove": "normal",
+        "high_drop": "slow"
+      },
+      "preferred_vfx": ["vignette_glow", "film_grain", "beat_zoom"],
+      "preferred_transitions": ["fade", "smoothleft", "circleopen"],
+      "color_grade": "high_contrast_teal_orange",
+      "min_beat_gap": 1.60,
+      "prompt_instruction": "Keep cuts longer (>= 1.5s) and smooth. Use 'fade' or 'smoothleft' transitions, 'vignette_glow' or 'film_grain' VFX, 'slow' speed on emotional peaks, and 'high_contrast_teal_orange' or 'moody_dark' color grading."
+    },
+    {
+      "name": "High-Energy Action",
+      "description": "Rapid beat-synced adrenaline cuts using fast velocity ramps, RGB glitches, and dynamic slides.",
+      "speed_rule": {
+        "low_buildup": "fast",
+        "mid_groove": "fast",
+        "high_drop": "slow"
+      },
+      "preferred_vfx": ["rgb_glitch", "camera_shake", "beat_zoom", "white_flash"],
+      "preferred_transitions": ["slideleft", "circleopen", "hard_cut"],
+      "color_grade": "high_contrast_teal_orange",
+      "min_beat_gap": 0.40,
+      "prompt_instruction": "Keep energy relentless with 'fast' speed on buildups and mid sections, brief 'slow' impact on drops, 'rgb_glitch' and 'camera_shake' VFX, and 'slideleft' or 'circleopen' transitions."
+    }
+  ]
+}
